@@ -1,4 +1,0 @@
-pyTelegramBot
-google-generativeai
-faker
-requests
